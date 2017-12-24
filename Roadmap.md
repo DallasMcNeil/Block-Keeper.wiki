@@ -4,3 +4,4 @@ To be implemented in future versions
 - Additional scramblers (3x3x3 stages, 2 gen, other puzzles)
 - BLD dialog asking if solve is successful or not before adding time
 - BLD split (stopping timer stores time of split, second stop stores final time)
+- Automated updates
