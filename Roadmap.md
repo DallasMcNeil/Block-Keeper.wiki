@@ -5,3 +5,7 @@ To be implemented in future versions
 - BLD dialog asking if solve is successful or not before adding time
 - BLD split (stopping timer stores time of split, second stop stores final time)
 - Automated updates
+- Store times for individual records
+- Round down formatted times
+- Options to clear times in session
+- Keep records heading at top of list
