@@ -7,5 +7,6 @@ To be implemented in future versions
 - Automated updates
 - Store times for individual records
 - Round down formatted times
-- Options to clear times in session
+- Session button to clear times in session
 - Keep records heading at top of list
+- Option to keep time showing after Stackmat is reset
