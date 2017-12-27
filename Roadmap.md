@@ -8,6 +8,5 @@ To be implemented in future versions
 - Store times for individual records
 - Round down formatted times
 - Session button to clear times in session
-- Keep records heading at top of list
 - Option to keep time showing after Stackmat is reset
 - Option to remove all formatting from time lists
