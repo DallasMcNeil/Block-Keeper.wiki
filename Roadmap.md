@@ -7,4 +7,3 @@ To be implemented in future versions
 - Automated updates
 - Session button to transfer session to another event
 - Option to keep time showing after Stackmat is reset
-- Show time and date of solve in hover over menu
