@@ -8,3 +8,4 @@ To be implemented in future versions
 - Session button to transfer session to another event
 - Option to keep time showing after Stackmat is reset
 - Distribution tool with milestone times, e.g (5 - 8 - 10 - 13 - 15 - 20 - 30 - 45) 
+- Video conversion with ffmpeg and option to adjust resolution and FPS
