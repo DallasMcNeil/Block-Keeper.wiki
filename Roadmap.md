@@ -9,4 +9,3 @@ To be implemented in future versions
 - Option to keep time showing after Stackmat is reset
 - Distribution tool with milestone times, e.g (5 - 8 - 10 - 13 - 15 - 20 - 30 - 45) 
 - Video conversion with ffmpeg and option to adjust resolution and FPS
-- Option to insert current scramble when adding time manually
