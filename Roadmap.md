@@ -7,3 +7,4 @@ To be implemented in future versions
 - Video conversion with ffmpeg and option to adjust resolution and FPS
 - Skewb, 3x3x3 BLD and Clock drawn scrambles
 - Persistent scramble and custom lists
+- Fix timer mouse input  
