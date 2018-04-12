@@ -8,3 +8,4 @@ To be implemented in future versions
 - Skewb, 3x3x3 BLD and Clock drawn scrambles
 - Persistent scramble and custom lists
 - Fix timer mouse input  
+- Option to select averages for session statistics 
